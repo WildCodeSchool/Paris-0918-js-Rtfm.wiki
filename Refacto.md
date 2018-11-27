@@ -5,7 +5,8 @@
 - Sortir les `exact` des routes avec :name
 - À la création d'un composant, toujours associer un fichier CSS et une classe qui lui est propre 
 - Passer sur du SCSS, après avoir installé `node-sass` 
-- Dans le SCSS passer sur une structure du type ``` .FicheArtist{
+- Dans le SCSS passer sur une structure du type 
+``` .FicheArtist{
         .artist{
 
         }
@@ -16,7 +17,7 @@
     }```
 - Dans les composants priviligier la destructuration const { errorBio } = this.state;
 - Mise en place d'un Eslint dans le package.json : 
-	```
+```
 	"eslintConfig": {
     "extends": "airbnb",
     "parser": "babel-eslint",
@@ -26,7 +27,8 @@
         "jsx"
       ]
     }
-  },```  et faire `npm i eslint-config-airbnb`  
+  },```
+  et faire `npm i eslint-config-airbnb`  
   ``
 - Pour chaque `props` penser à faire des propTypes + defaultProps 
 - Créer un MuUIThemeProvider global à l'application et mis en place au même niveau que le BrowserRouter
